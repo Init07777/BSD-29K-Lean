@@ -1,0 +1,28 @@
+BSD-Lean Dataset Attribution & Modification Notice
+===================================================
+
+1. Upstream Source Attribution
+   This dataset is derived from the formal Lean 4 proof artifacts in the
+   `openai/math` repository:
+   - Repository: https://github.com/openai/math
+   - Upstream Commit: 0364b3e06d1c3b91010358658966a9ae79491f15
+   - Lean Toolchain: leanprover/lean4:v4.34.1
+   - Upstream License: Apache License, Version 2.0
+   - Copyright: OpenAI (and Formal Conjectures Authors for challenge specifications)
+
+2. Summary of Modifications & Curation
+   - Scanned 36,691 Lean 4 source files (6,601,126 lines, 547,338 declarations)
+     spanning the Birch and Swinnerton-Dyer (BSD) conjecture formalizations
+     (Weak BSD over Q, Strong BSD over Q, and Strong BSD for Abelian Varieties
+     over Number Fields).
+   - Filtered out 300,000+ trivial 1-3 line lemmas, thin wrapper declarations,
+     non-tactic plumbing connectors, duplicate statements, and domain-specific
+     macro-heavy proofs via multi-dimensional quality scoring and Mathlib
+     concept-grounding analysis.
+   - Reconstructed scoped compilation headers (`import`, `set_option`, `open`,
+     `variable`, `include`) and split the corpus at the module level into
+     zero-overlap `train`, `validation`, and `test` splits.
+   - Transformed curated parent theorems into multi-task formal reasoning
+     exercises (`whole_proof`, `continuation`, `bridge`, `hinted_proof`) with
+     verified byte-exact template reconstruction, alongside the 500-problem
+     zero-contamination `BSD-Bench-500` evaluation suite.

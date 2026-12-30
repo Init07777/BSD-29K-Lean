@@ -1,0 +1,12 @@
+# Upstream large formalization repo & generated artifacts
+openai-math/
+bsd_mining/out/
+release_hf/data/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,59 @@
+{
+  "raw_files_scanned": 36691,
+  "raw_lines_scanned": 6601126,
+  "raw_theorems_scanned": 547338,
+  "curated_theorems_total": 11075,
+  "curated_files_covered": 6311,
+  "curated_modules_covered": 6311,
+  "theorems_by_split": {
+    "train": 9533,
+    "validation": 553,
+    "test": 989
+  },
+  "theorems_by_tier": {
+    "Gold": 2388,
+    "Silver": 8687
+  },
+  "theorems_by_family": {
+    "NumberFieldBSD_AV": 8583,
+    "WeakBSD_Q": 2313,
+    "StrongBSD_Q": 179
+  },
+  "theorems_by_difficulty": {
+    "hard": 3337,
+    "challenge": 255,
+    "medium": 7483
+  },
+  "theorems_pure_mathlib": 9136,
+  "exercises_total": 28841,
+  "exercises_reconstruction_verified": 28841,
+  "exercises_by_split": {
+    "train": 24521,
+    "validation": 1404,
+    "test": 2916
+  },
+  "exercises_by_task_type": {
+    "whole_proof": 11075,
+    "continuation": 8463,
+    "bridge": 5311,
+    "hinted_proof": 3992
+  },
+  "exercises_by_family": {
+    "NumberFieldBSD_AV": 22329,
+    "WeakBSD_Q": 6045,
+    "StrongBSD_Q": 467
+  },
+  "benchmark_total": 500,
+  "benchmark_by_family": {
+    "NumberFieldBSD_AV": 312,
+    "WeakBSD_Q": 180,
+    "StrongBSD_Q": 8
+  },
+  "benchmark_by_difficulty": {
+    "hard": 323,
+    "challenge": 45,
+    "medium": 132
+  },
+  "source_commit": "0364b3e06d1c3b91010358658966a9ae79491f15",
+  "lean_toolchain": "leanprover/lean4:v4.34.1"
+}
